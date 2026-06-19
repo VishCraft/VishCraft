@@ -1,54 +1,75 @@
 # Hi there, I'm Vishal Kompella 👋
 
-Welcome to my GitHub profile! I'm a full-stack developer with a passion for creating web applications that combine the best of front-end and back-end technologies.
+Welcome to my GitHub profile!
 
-## 🌱 I'm currently learning
+I'm a Software Engineer with 4+ years of experience building distributed systems, real-time data pipelines, cloud-native applications, and AI-powered solutions. My work spans fintech, telecom, and intelligent software platforms, with a focus on designing scalable backend systems, event-driven architectures, and production-grade applications.
 
--Development of modern and interactive user interfaces using React and Vue.js. Emphasizing UI/UX best practices and implementing responsive web applications.
+## 🚀 What I Work On
 
--Focusing on server-side development with Node.js and Express.js. Gaining expertise in building scalable and efficient APIs, understanding routing, middleware, and database interactions.
+- Designing distributed systems and event-driven architectures using Apache Kafka, microservices, and cloud-native technologies.
+- Building scalable backend services with Java, Spring Boot, Python, FastAPI, and Flask.
+- Developing full-stack applications using React.js, TypeScript, Next.js, and modern web technologies.
+- Architecting real-time data processing pipelines and analytics platforms on AWS.
+- Creating AI-powered applications using LLMs, Retrieval-Augmented Generation (RAG), LangGraph, CrewAI, NLP, and vector search.
+- Improving system reliability, observability, and performance through monitoring, testing, and automation.
 
--Developing proficiency in both relational (MySQL) and NoSQL (MongoDB) database systems. Designing and implementing database schemas, performing CRUD operations, and ensuring data integrity.
+## 🌱 Currently Exploring
 
--Acquiring skills in deploying and maintaining applications through DevOps practices. Exploring deployment automation, continuous integration, and containerization tools for efficient software development workflows.
+- Advanced distributed systems design and scalability patterns.
+- Large Language Models (LLMs), AI agents, and multi-agent orchestration frameworks.
+- Event streaming platforms and high-throughput data processing architectures.
+- Cloud infrastructure, containerization, and DevOps best practices.
+- System design, reliability engineering, and observability at scale.
+- Data engineering and modern analytics platforms on AWS.
 
--Studying advanced concepts in database management systems, including data modeling, optimization, and security. Exploring the integration of databases into real-world applications.
+## 👀 Interests
 
--Understanding the end-to-end process of developing information systems. Covering requirements gathering, system design, implementation, testing, and maintenance.
+- Distributed systems and backend engineering.
+- Event-driven architecture and real-time data streaming.
+- Artificial Intelligence, Generative AI, and intelligent automation.
+- Cloud-native application development and platform engineering.
+- Fintech infrastructure and large-scale transaction processing systems.
+- Open-source software, developer tools, and engineering best practices.
 
--Exploring techniques and tools for visualizing and reporting data in an informative and compelling manner. Developing skills in creating meaningful insights from complex datasets.
+## 🛠️ Tech Stack
 
--Studying techniques for analyzing large volumes of data, extracting valuable insights, and making data-driven decisions. Exploring big data technologies and platforms.
+### Languages
+Java • Python • TypeScript • JavaScript • C++ • SQL
 
--Delving into advanced concepts of big data analytics and artificial intelligence. Exploring machine learning algorithms, predictive analytics, and their applications.
+### Backend
+Spring Boot • FastAPI • Flask • REST APIs • Microservices
 
+### Frontend
+React.js • Next.js • TypeScript
 
-## 👀 I'm interested in
+### Streaming & Distributed Systems
+Apache Kafka • Event-Driven Architecture • Real-Time Data Pipelines
 
--Designing and developing scalable and performant web applications using the latest front-end (React, Vue.js) and back-end (Node.js, Express.js) technologies.
+### Cloud & DevOps
+AWS (EC2, S3, Lambda, RDS, Glue, Athena) • Docker • CI/CD • Git
 
--Exploring and staying updated on emerging JavaScript libraries and frameworks to enhance my toolkit for creating innovative and efficient solutions.
+### Databases
+PostgreSQL • MySQL • Oracle • MongoDB • Elasticsearch
 
--Gaining expertise in Spring Boot to build efficient, secure, and scalable Java-based back-end applications.
+### AI & Data
+LLMs • RAG • LangGraph • CrewAI • NLP • AWS Textract • Pandas • NumPy
 
--Tackling and solving complex coding challenges, leveraging my understanding of data structures, algorithms, and optimization techniques.
+## 📌 Featured Projects
 
--Actively collaborating on open-source projects related to database systems, information systems development, and data visualization to contribute to the developer community and gain practical experience in real-world projects.
+### NeuralDesk — RAG-Based AI Knowledge Assistant
+- Built a production-grade AI knowledge assistant using Next.js and FastAPI.
+- Leveraged LangGraph and CrewAI for multi-agent orchestration.
+- Implemented hybrid vector search and Retrieval-Augmented Generation (RAG) for cited question answering over enterprise documents.
 
-## 💞️ I'm looking to collaborate on
+### Spotify Analytics Pipeline — Serverless ETL on AWS
+- Architected an end-to-end AWS data engineering pipeline using S3, Glue, Athena, and Glue Crawlers.
+- Built a scalable serverless data lake for ingestion, transformation, cataloging, and analytics.
 
-I'm open to collaborating on projects related to web development, whether it's creating a new web app, improving existing projects, or tackling challenging problems. If you have an exciting project idea or need assistance with web development tasks, feel free to reach out!
+## 🤝 Let's Connect
 
-## 📫 How to reach me
+I'm always interested in collaborating on projects involving distributed systems, cloud-native applications, AI platforms, and scalable software engineering.
 
-You can connect with me through the following channels:
+📫 Reach me on LinkedIn: https://www.linkedin.com/in/vishalkla/
 
-- Email: vishalk.vce@gmail.com 
-- LinkedIn: https://www.linkedin.com/in/vishalkla/ 
+⭐ Feel free to explore my repositories and connect with me!
 
-Feel free to explore my repositories and projects. If you find anything interesting or have any questions, don't hesitate to get in touch. Let's learn and grow together! 🚀
-
-<!---
-VishCraft/VishCraft is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
