@@ -1,81 +1,77 @@
+
 # Hi there, I'm Vishal Kompella 👋
 
 Welcome to my GitHub profile!
 
-I'm a **Data Engineer** with 5+ years of experience designing and building scalable data platforms, real-time data pipelines, distributed systems, cloud-native solutions, and AI-powered applications. My work spans fintech, telecommunications, cloud, and intelligent software platforms, with a focus on building reliable data pipelines, event-driven architectures, data processing systems, and production-grade data solutions.
+I'm a **Software Engineer with 5+ years of experience** designing, developing, and delivering scalable software applications, distributed systems, cloud-native architectures, and AI-powered solutions. My experience spans telecommunications, fintech, enterprise technology, and intelligent applications, with a strong focus on backend engineering, API development, microservices, system integration, and production-grade software.
+
+I enjoy solving complex engineering problems, designing scalable architectures, optimizing application performance, and transforming business requirements into maintainable software solutions. My technical interests span Software Engineering, Backend Development, Cloud Computing, Generative AI, and Data Engineering.
 
 ## 🚀 What I Work On
 
-- 🔹 Designing and building scalable **batch and real-time data pipelines** using Python, SQL, Apache Spark, Apache Kafka, and cloud technologies.
-- 🔹 Developing robust **ETL/ELT workflows** for data ingestion, transformation, integration, and analytics.
-- 🔹 Building **distributed data processing systems** capable of handling high-volume and high-velocity data.
-- 🔹 Architecting **cloud-based data platforms** and data pipelines using AWS and Azure.
-- 🔹 Working with **relational and NoSQL databases** to optimize data storage, processing, and query performance.
-- 🔹 Developing **real-time streaming solutions** using Apache Kafka and event-driven architectures.
-- 🔹 Implementing **data quality, validation, monitoring, and observability** frameworks to build reliable data platforms.
-- 🔹 Creating AI-powered data applications using **LLMs, RAG, LangGraph, CrewAI, NLP, and vector search**.
-- 🔹 Transforming structured and unstructured data into **actionable insights** through analytics and intelligent automation.
+- 🔹 Designing and developing scalable **backend applications, RESTful APIs, and microservices** using Python, Java, FastAPI, and Node.js.
+- 🔹 Building modern **full-stack applications** using React, TypeScript, JavaScript, and cloud-native technologies.
+- 🔹 Architecting **distributed systems and event-driven applications** using Apache Kafka and asynchronous processing patterns.
+- 🔹 Developing scalable **cloud-native applications and services** across AWS and Microsoft Azure.
+- 🔹 Designing and integrating **REST APIs, third-party services, and enterprise systems** to support complex business workflows.
+- 🔹 Building AI-powered applications using **Generative AI, LLMs, RAG, AI agents, and intelligent automation**.
+- 🔹 Integrating AI capabilities into enterprise applications through **LLM orchestration, vector search, semantic retrieval, and NLP**.
+- 🔹 Engineering scalable **data pipelines and distributed processing workflows** using Python, SQL, Apache Spark, and cloud data platforms.
+- 🔹 Optimizing application performance, database queries, caching strategies, and system reliability.
+- 🔹 Implementing automated testing, CI/CD workflows, monitoring, and engineering best practices.
 
 ## 🌱 Currently Exploring
 
-- 🚀 Modern **data architecture** and scalable data platform design.
-- 🤖 **Large Language Models (LLMs), AI agents, RAG**, and intelligent data applications.
-- ⚡ **Real-time streaming** and high-throughput data processing architectures.
-- 🔥 **Apache Spark, Apache Kafka**, and distributed data processing patterns.
-- ☁️ **Cloud data engineering** and modern analytics platforms on AWS and Azure.
-- 🗄️ **Data lake, data warehouse, and lakehouse architectures**.
-- 🔄 Advanced **ETL/ELT and data integration** patterns.
-- 📊 **Data quality, governance, observability, and reliability** at scale.
-- 🏗️ System design and optimization for **large-scale data platforms**.
+- 🚀 Advanced **System Design, Software Architecture, and Distributed Systems**.
+- 🤖 **Generative AI, LLM applications, AI agents, RAG, and multi-agent orchestration**.
+- ⚡ Scalable **microservices, event-driven architectures, and asynchronous systems**.
+- 🔥 Backend performance optimization, API design, and application scalability.
+- ☁️ Cloud-native application development and architecture using AWS and Azure.
+- 🧠 AI application frameworks, vector databases, semantic search, and intelligent automation.
+- 🏗️ Containerization, Kubernetes, Docker, and cloud deployment strategies.
+- 🔄 Automated testing, CI/CD, observability, and production engineering.
+- 📊 Distributed data processing, modern data platforms, and real-time data pipelines.
 
 ## 👀 Interests
 
-- 📊 Data Engineering and large-scale data platforms.
-- ⚡ Batch and real-time data processing.
-- 🔄 Distributed systems and event-driven architectures.
-- ☁️ Cloud data engineering and modern data architectures.
-- 📈 Data analytics, data quality, and data platform reliability.
-- 🤖 Artificial Intelligence, Generative AI, and intelligent data applications.
-- 💳 Fintech data infrastructure and large-scale transaction processing.
-- 🌐 Open-source data tools and engineering best practices.
+- 💻 Software Engineering and Backend Development.
+- 🏗️ System Design, Software Architecture, and Distributed Systems.
+- 🌐 Full-Stack Development and Enterprise Applications.
+- ⚡ Microservices and Event-Driven Architectures.
+- ☁️ Cloud-Native Engineering and Scalable Infrastructure.
+- 🤖 Artificial Intelligence, Generative AI, and Agentic Applications.
+- 🧠 Large Language Models, RAG, and AI-powered automation.
+- 📊 Data Engineering, Data Platforms, and Distributed Processing.
+- 🔐 Application Security, Reliability, and Performance Optimization.
+- 🌍 Open-Source Software and Engineering Best Practices.
 
 ## 🛠️ Tech Stack
 
-### Languages
-`Python` `SQL` `Java`
+### Programming Languages
+`Python` `Java` `JavaScript` `TypeScript` `SQL`
 
-### Data Engineering
-`Apache Spark` `Apache Kafka` `ETL` `ELT` `Data Pipelines` `Data Processing` `Data Integration`
+### Backend & Software Engineering
+`FastAPI` `Node.js` `REST APIs` `Microservices` `Spring Boot` `Redis` `Apache Kafka`
 
-### Cloud & Data Platforms
-`AWS` `Azure` `Data Lakes` `Data Warehouses` `Lakehouse`
+### Frontend Development
+`React` `TypeScript` `JavaScript` `HTML` `CSS`
 
-### Databases
-`PostgreSQL` `MySQL` `MongoDB` `Redis`
+### AI & Generative AI
+`LLMs` `RAG` `LangGraph` `CrewAI` `NLP` `Vector Search` `AI Agents`
 
-### AI & Machine Learning
-`LLMs` `RAG` `NLP` `LangGraph` `CrewAI` `Vector Search`
+### Cloud & Infrastructure
+`AWS` `Microsoft Azure` `Docker` `Kubernetes` `CI/CD` `Git`
 
-### DevOps & Engineering
-`Docker` `Kubernetes` `Git` `CI/CD` `REST APIs` `Microservices`
+### Data Engineering & Databases
+`Apache Spark` `PySpark` `dbt` `Snowflake` `Databricks` `PostgreSQL` `MySQL` `MongoDB`
 
-
-## 📌 Featured Projects
-
-### NeuralDesk — RAG-Based AI Knowledge Assistant
-- Built a production-grade AI knowledge assistant using Next.js and FastAPI.
-- Leveraged LangGraph and CrewAI for multi-agent orchestration.
-- Implemented hybrid vector search and Retrieval-Augmented Generation (RAG) for cited question answering over enterprise documents.
-
-### Spotify Analytics Pipeline — Serverless ETL on AWS
-- Architected an end-to-end AWS data engineering pipeline using S3, Glue, Athena, and Glue Crawlers.
-- Built a scalable serverless data lake for ingestion, transformation, cataloging, and analytics.
+### Testing & Engineering Practices
+`Unit Testing` `Integration Testing` `Playwright` `API Testing` `Code Reviews` `Agile Development`
 
 ## 🤝 Let's Connect
 
-I'm always interested in collaborating on projects involving cloud-native applications, AI platforms, and scalable Data engineering.
+I'm interested in collaborating on projects involving scalable software systems, backend engineering, cloud-native applications, Generative AI, and modern data platforms.
 
-📫 Reach me on LinkedIn: https://www.linkedin.com/in/vishalkla/
+📫 **LinkedIn:** [linkedin.com/in/vishalkla](www.linkedin.com/in/vishalkompella)
 
-⭐ Feel free to explore my repositories and connect with me!
-
+⭐ Feel free to explore my repositories, check out my projects, and connect!
