@@ -72,6 +72,6 @@ I enjoy solving complex engineering problems, designing scalable architectures, 
 
 I'm interested in collaborating on projects involving scalable software systems, backend engineering, cloud-native applications, Generative AI, and modern data platforms.
 
-📫 **LinkedIn:** [linkedin.com/in/vishalkla](www.linkedin.com/in/vishalkompella)
+📫 **LinkedIn:** [linkedin.com/in/vishalkompella](www.linkedin.com/in/vishalkompella)
 
 ⭐ Feel free to explore my repositories, check out my projects, and connect!
